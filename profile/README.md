@@ -1,82 +1,68 @@
-<img align="right" alt="Page Visitor Counter" src="https://visitor-badge.laobi.icu/badge?page_id=Parallel-Dream-Studio/.github">
+<div align="center">
 
-<div align="center" style="vertical-align:middle;">
-  <a href="https://github.com/Parallel-Dream-Studio">
-  <img alt="Parallel Dream Logo" style="vertical-align:middle;" src="https://avatars.githubusercontent.com/u/134384272?s=200&v=4" height="50px">
-    <img style="vertical-align:middle;" alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=500&center=true&vCenter=true&multiline=true&width=435&height=75&lines=Welcome+to;Parallel+Dream+Studio"/>
-  <img alt="Parallel Dream Logo" style="vertical-align:middle;" src="https://avatars.githubusercontent.com/u/134384272?s=200&v=4" height="50px">
-  </a>
+<img alt="Parallel Dream Studio" src="./assets/logo-studio-mark.png" width="160">
+
+# PARALLEL DREAM STUDIO
+
+### Worlds that run side by side with yours.
+
+An independent game studio building handcrafted games that teach, surprise and live on their own, and the tools we make along the way.
+
+[![Website](https://img.shields.io/badge/Website-epicurio.eu-2fe6f0?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1a2a)](https://epicurio.eu)
+[![Careers](https://img.shields.io/badge/Careers-Join%20us-2fe6f0?style=flat-square&logo=rocket&logoColor=white&labelColor=0b1a2a)](https://epicurio.eu/jobs)
+[![Contact](https://img.shields.io/badge/Contact-Say%20hello-2fe6f0?style=flat-square&logo=maildotru&logoColor=white&labelColor=0b1a2a)](mailto:contact@epicurio.eu)
+
 </div>
 
-<br>
+---
 
-<h2 align="left">📜 About us 📜</h2>
-<p align="left">
-  <b>Parallel Dream Studio</b> is a dynamic video game studio co-founded in 2023 by <a href="https://github.com/Wedokia/">Maxime Cerruti</a> and <a href="https://github.com/Dragan-Constantin/">Constantin Dragan</a>.
-  <br>
-  <div align="center">
-    <a href="https://github.com/Wedokia/">
-      <img alt="Wedokia" style="vertical-align:middle;" src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/104192339?v=4&h=100&w=100&fit=cover&mask=circle&maxage=7d" heihgt="75"/>
-    </a>
-    &emsp;&emsp;
-    <a href="https://github.com/Dragan-Constantin/">
-      <img alt="CoffeeOveflow" style="vertical-align:middle;" src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/93822773?v=4&h=100&w=100&fit=cover&mask=circle&maxage=7d" heihgt="75"/>
-    </a>
-  </div>
-  <div align="center">
-    M. Cerruti&emsp;&emsp;&nbsp;&nbsp;&nbsp;&emsp;&emsp;C. Dragan
-  </div>
-  <br>
-  <div>
-    After a rough beginning, we now have a team of 12 passionate individuals of all backgrounds.
-  </div>
+## 👋 Hi, we're Parallel Dream
+
+We're an independent team of developers and creators who believe games can be **places to learn, to play and to belong**. Every project starts as a dream: a feeling, a mechanic, a "what if?". We chase it until it's something you can hold in your hands, whether that's a quest that makes a lesson click, a controller you can pick up, or a village that keeps living when you look away.
+
+This GitHub is where the work happens: our games, the tools we build alongside them, and the prototypes we couldn't bear to delete.
+
+## 🎮 Our games
+
+> [!TIP]
+> Teachers and schools interested in bringing EpiCurio to the classroom: write to us at **contact@epicurio.eu**.
+
+|                                                                                               | Game                                | Description                                                                                                                                                                                                                                 | Status            |
+| :-------------------------------------------------------------------------------------------: | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+|                <img src="./assets/logo-small.webp" width="96" alt="EpiCurio">                 | **[EpiCurio](https://epicurio.eu)** | An educational pixel-art adventure game where your lessons become quests. Explore a living world, meet its inhabitants and solve challenges by _understanding_, not reciting.                                                               | 🚧 In development |
+| <img src="./assets/logo-project-quack-reloaded.webp" width="96" alt="Project Quack Reloaded"> | **Project Quack Reloaded**          | A modern reimagining of the classic arcade duck-shooting experience, featuring enhanced gameplay, multiple game modes and a custom-built physical controller.                                                                               | {{STATUS}}        |
+|        <img src="./assets/logo-the-last-thread.webp" width="96" alt="The Last Thread">        | **The Last Thread**                 | A hand-crafted 2D Metroidvania where you explore the vast remains of a fallen god, mastering fluid combat and thread-based abilities across a beautiful, decaying world.                                                                    | {{STATUS}}        |
+|        <img src="./assets/logo-thinking-vale.webp" width="96" alt="The Thinking Vale">        | **The Thinking Vale**               | An experimental 3D life simulation set in a charming, pixel-styled village, where autonomous AI-driven characters develop their own personalities, relationships and routines. The player is not the center of the story, but a part of it. | {{STATUS}}        |
+
+## 🛠️ Tools
+
+|                                                                                         | Tool                   | What it does                                                                                                                                         | Part of                |
+| :-------------------------------------------------------------------------------------: | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+|           <img src="./assets/logo-small.webp" width="96" alt="Level Creator">           | **Level Creator**      | A region editor: place the scenery, add characters and link them to challenges, so teachers and creators can build custom quests for their students. | EpiCurio               |
+|        <img src="./assets/logo-small.webp" width="96" alt="Tower of Knowledge">         | **Tower of Knowledge** | AI agents procedurally build the floors and challenges of a revision tower from your course materials and goals, getting harder as you climb.        | EpiCurio               |
+|             <img src="./assets/logo-small.webp" width="96" alt="Classroom">             | **Classroom**          | A virtual classroom level where students and their teacher meet, with live follow-up, exercises, a shared whiteboard, text chat and voice.           | EpiCurio               |
+| <img src="./assets/logo-project-quack-reloaded.webp" width="96" alt="Quack Controller"> | **Quack Controller**   | The custom-built physical controller designed for Project Quack Reloaded.                                                                            | Project Quack Reloaded |
+
+## 🤝 Get involved
+
+- **Share ideas.** Have a feature you'd love to see in EpiCurio? Send it through the [suggestions page](https://epicurio.eu/suggestions).
+- **Contribute.** Read the `CONTRIBUTING.md` in each repo, open an issue before a big PR, and be kind.
+- **Work with us.** We hire from the Epitech community first and are open to creative people beyond it. Check our [careers page](https://epicurio.eu/jobs) or write to **jobs@epicurio.eu**.
+
+<!--
+## 🧰 What we build with
+
+<p>
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white">
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white">
+  <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white">
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white">
+  <img src="https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white">
 </p>
+-->
 
-<br>
+---
 
-<h3 align="left">🚀 Our mission 🚀</h3>
-<p align="left">
-  Our mission is to provide a platform for students to explore their passion for game development while pursuing their studies.
-  <br>
-  Here, we strive to create a diverse range of video games, catering to different genres and scales.
-  <br><br>
-  <b>Our primary goal</b> is to foster a <b>creative environment</b> that encourages students with <b>artistic</b>, <b>engineering</b>, and <b>programming</b> backgrounds to delve into the exciting realm of game creation.
-  <br><br>
-  By combining our academic pursuits with our love for gaming, we aim to empower aspiring developers to unleash their creativity and develop practical skills.
-  <br>
-  Parallel Dream Studio is dedicated to promoting a collaborative and enjoyable experience in the world of video game development.
-</p>
-
-<br>
-
-<h3 align="left">📫 How to reach us 📫</h3>
-<p align="left">
-  We love connecting with fellow developers, gamers, and enthusiasts.
-  If you have any questions, feedback, or collaboration ideas, you can reach out to us via:
-  <div align="center">
-    <a href="link to be added">
-      <img alt="discord" src="https://img.shields.io/badge/discord-%23008491.svg?&style=for-the-badge&logo=discord&logoColor=white" height=23/>
-    </a>
-    <a href="mailto:constantin.dragan@efrei.net?cc=maxime.cerruti@efrei.net&subject=%5BParallel%20Dream%5D%20-%20&body=%3Cplease%20tell%20us%20how%20you%20found%20out%20about%20us%3E">
-      <img alt="email" src="https://img.shields.io/badge/mail-008491?style=for-the-badge&logo=microsoft-outlook&logoColor=white" height=23/>
-    </a>
-    <a href="link to be added">
-      <img alt="soundcloud" src="https://img.shields.io/badge/soundcloud-008491?style=for-the-badge&logo=soundcloud&logoColor=white" height=23/>
-    </a>
-    <a href="link to be added">
-      <img alt="instagram" src="https://img.shields.io/badge/instagram-008491?style=for-the-badge&logo=instagram&logoColor=white" height=23/>
-    </a>
-    <a href="link to be added">
-      <img alt="website" src="https://img.shields.io/badge/Website-%23008491.svg?style=for-the-badge&logo=about.me&logoColor=white" height=24/>
-    </a>
-  </div>
-</p>
-
-<br>
-
-<hr>
-<p align="center">
-  Thank you for visiting Parallel Dream Studio's GitHub Organization page!
-  <br>
-  Stay tuned for exciting updates, new projects, and innovative games!
-</p>
+<div align="center">
+  <sub>Made with ☕ and too many prototypes by <b>Parallel Dream Studio</b> · <a href="https://epicurio.eu">epicurio.eu</a></sub>
+</div>
