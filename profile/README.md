@@ -8,9 +8,9 @@
 
 An independent game studio building handcrafted games that teach, surprise and live on their own, and the tools we make along the way.
 
-[![Website](https://img.shields.io/badge/Website-epicurio.eu-2fe6f0?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1a2a)](https://epicurio.eu)
-[![Careers](https://img.shields.io/badge/Careers-Join%20us-2fe6f0?style=flat-square&logo=rocket&logoColor=white&labelColor=0b1a2a)](https://epicurio.eu/jobs)
-[![Contact](https://img.shields.io/badge/Contact-Say%20hello-2fe6f0?style=flat-square&logo=maildotru&logoColor=white&labelColor=0b1a2a)](mailto:contact@epicurio.eu)
+[![Website](https://img.shields.io/badge/Website-epicurio.eu-2fe6f0?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org)
+[![Careers](https://img.shields.io/badge/Careers-Join%20us-2fe6f0?style=flat-square&logo=rocket&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org/jobs)
+[![Contact](https://img.shields.io/badge/Contact-Say%20hello-2fe6f0?style=flat-square&logo=maildotru&logoColor=white&labelColor=0b1a2a)](mailto:contact@paralleldreamstudio.org)
 
 </div>
 
@@ -29,7 +29,7 @@ This GitHub is where the work happens: our games, the tools we build alongside t
 
 |                                                                                               | Game                                | Description                                                                                                                                                                                                                                 | Status            |
 | :-------------------------------------------------------------------------------------------: | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-|                <img src="./assets/logo-small.webp" width="96" alt="EpiCurio">                 | **[EpiCurio](https://epicurio.eu)** | An educational pixel-art adventure game where your lessons become quests. Explore a living world, meet its inhabitants and solve challenges by _understanding_, not reciting.                                                               | 🚧 In development |
+|                <img src="./assets/logo-small.webp" width="96" alt="EpiCurio">                 | **[EpiCurio](https://www.epicurio.org)** | An educational pixel-art adventure game where your lessons become quests. Explore a living world, meet its inhabitants and solve challenges by _understanding_, not reciting.                                                               | 🚧 In development |
 | <img src="./assets/logo-project-quack-reloaded.webp" width="96" alt="Project Quack Reloaded"> | **Project Quack Reloaded**          | A modern reimagining of the classic arcade duck-shooting experience, featuring enhanced gameplay, multiple game modes and a custom-built physical controller.                                                                               | {{STATUS}}        |
 |        <img src="./assets/logo-the-last-thread.webp" width="96" alt="The Last Thread">        | **The Last Thread**                 | A hand-crafted 2D Metroidvania where you explore the vast remains of a fallen god, mastering fluid combat and thread-based abilities across a beautiful, decaying world.                                                                    | {{STATUS}}        |
 |        <img src="./assets/logo-thinking-vale.webp" width="96" alt="The Thinking Vale">        | **The Thinking Vale**               | An experimental 3D life simulation set in a charming, pixel-styled village, where autonomous AI-driven characters develop their own personalities, relationships and routines. The player is not the center of the story, but a part of it. | {{STATUS}}        |
@@ -45,21 +45,18 @@ This GitHub is where the work happens: our games, the tools we build alongside t
 
 ## 🤝 Get involved
 
-- **Share ideas.** Have a feature you'd love to see in EpiCurio? Send it through the [suggestions page](https://epicurio.eu/suggestions).
+- **Share ideas.** Have a feature you'd love to see in EpiCurio? Send it through the [suggestions page](https://www.epicurio.org/suggestions).
 - **Contribute.** Read the `CONTRIBUTING.md` in each repo, open an issue before a big PR, and be kind.
-- **Work with us.** We hire from the Epitech community first and are open to creative people beyond it. Check our [careers page](https://epicurio.eu/jobs) or write to **jobs@epicurio.eu**.
+- **Work with us.** We hire from the Epitech community first and are open to creative people beyond it. Check our [careers page](https://epicurio.org/jobs) or write to **jobs@epicurio.eu**.
 
-<!--
 ## 🧰 What we build with
 
 <p>
   <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white">
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white">
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white">
   <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white">
   <img src="https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white">
 </p>
--->
 
 ---
 
