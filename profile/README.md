@@ -8,7 +8,7 @@
 
 An independent game studio building handcrafted games that teach, surprise and live on their own, and the tools we make along the way.
 
-[![Website](https://img.shields.io/badge/Website-paralleldreamstudio.org-2fe6f0?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org)
+[![Website](https://img.shields.io/badge/Website-Visit%20us-2fe6f0?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org)
 [![Careers](https://img.shields.io/badge/Careers-Join%20us-2fe6f0?style=flat-square&logo=rocket&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org/jobs)
 [![Contact](https://img.shields.io/badge/Contact-Say%20hello-2fe6f0?style=flat-square&logo=maildotru&logoColor=white&labelColor=0b1a2a)](mailto:contact@paralleldreamstudio.org)
 
