@@ -25,7 +25,7 @@ This GitHub is where the work happens: our games, the tools we build alongside t
 ## 🎮 Our games
 
 > [!TIP]
-> Teachers and schools interested in bringing EpiCurio to the classroom: write to us at **contact@epicurio.eu**.
+> Teachers and schools interested in bringing EpiCurio to the classroom: write to us at **contact@epicurio.org**.
 
 |                                                                                               | Game                                | Description                                                                                                                                                                                                                                 | Status            |
 | :-------------------------------------------------------------------------------------------: | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
