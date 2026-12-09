@@ -8,7 +8,7 @@
 
 An independent game studio building handcrafted games that teach, surprise and live on their own, and the tools we make along the way.
 
-[![Website](https://img.shields.io/badge/Website-epicurio.eu-2fe6f0?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org)
+[![Website](https://img.shields.io/badge/Website-paralleldreamstudio.org-2fe6f0?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org)
 [![Careers](https://img.shields.io/badge/Careers-Join%20us-2fe6f0?style=flat-square&logo=rocket&logoColor=white&labelColor=0b1a2a)](https://www.paralleldreamstudio.org/jobs)
 [![Contact](https://img.shields.io/badge/Contact-Say%20hello-2fe6f0?style=flat-square&logo=maildotru&logoColor=white&labelColor=0b1a2a)](mailto:contact@paralleldreamstudio.org)
 
@@ -30,7 +30,7 @@ This GitHub is where the work happens: our games, the tools we build alongside t
 |                                                                                               | Game                                | Description                                                                                                                                                                                                                                 | Status            |
 | :-------------------------------------------------------------------------------------------: | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 |                <img src="./assets/logo-small.webp" width="96" alt="EpiCurio">                 | **[EpiCurio](https://www.epicurio.org)** | An educational pixel-art adventure game where your lessons become quests. Explore a living world, meet its inhabitants and solve challenges by _understanding_, not reciting.                                                               | 🚧 In development |
-| <img src="./assets/logo-project-quack-reloaded.webp" width="96" alt="Project Quack Reloaded"> | **Project Quack Reloaded**          | A modern reimagining of the classic arcade duck-shooting experience, featuring enhanced gameplay, multiple game modes and a custom-built physical controller.                                                                               | {{STATUS}}        |
+| <img src="./assets/logo-project-quack-reloaded.webp" width="96" alt="Quack Reloaded"> | **Quack Reloaded**          | A modern reimagining of the classic arcade duck-shooting experience, featuring enhanced gameplay, multiple game modes and a custom-built physical controller.                                                                               | {{STATUS}}        |
 |        <img src="./assets/logo-the-last-thread.webp" width="96" alt="The Last Thread">        | **The Last Thread**                 | A hand-crafted 2D Metroidvania where you explore the vast remains of a fallen god, mastering fluid combat and thread-based abilities across a beautiful, decaying world.                                                                    | {{STATUS}}        |
 |        <img src="./assets/logo-thinking-vale.webp" width="96" alt="The Thinking Vale">        | **The Thinking Vale**               | An experimental 3D life simulation set in a charming, pixel-styled village, where autonomous AI-driven characters develop their own personalities, relationships and routines. The player is not the center of the story, but a part of it. | {{STATUS}}        |
 
@@ -61,5 +61,5 @@ This GitHub is where the work happens: our games, the tools we build alongside t
 ---
 
 <div align="center">
-  <sub>Made with ☕ and too many prototypes by <b>Parallel Dream Studio</b> · <a href="https://epicurio.eu">epicurio.eu</a></sub>
+  <sub>Made with ☕ and too many prototypes by <b>Parallel Dream Studio</b> · <a href="https://www.paralleldreamstudio.org">paralleldreamstudio.org</a></sub>
 </div>
